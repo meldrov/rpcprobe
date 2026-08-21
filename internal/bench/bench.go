@@ -5,6 +5,7 @@ package bench
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"io"
 	"sort"
@@ -135,9 +136,9 @@ func errKind(err error) string {
 		return "rate-limited"
 	case rpc.IsTimeout(err):
 		return "timeout"
-	case errorsAs(err, &he):
+	case errors.As(err, &he):
 		return fmt.Sprintf("http-%d", he.StatusCode)
-	case errorsAs(err, &re):
+	case errors.As(err, &re):
 		return fmt.Sprintf("rpc-%d", re.Code)
 	default:
 		return "transport"
