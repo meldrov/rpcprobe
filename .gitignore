@@ -1,0 +1,7 @@
+/bin/
+/dist/
+/rpcprobe
+*.test
+*.out
+coverage.*
+.DS_Store

@@ -1,0 +1,4 @@
+# Chains other than mainnet. rpcprobe groups lag/consistency by chain id,
+# so mixing chains in one run is fine.
+base=https://mainnet.base.org
+arbitrum=https://arb1.arbitrum.io/rpc

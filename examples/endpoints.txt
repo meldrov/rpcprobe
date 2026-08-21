@@ -1,0 +1,10 @@
+# Ethereum mainnet public endpoints (no API key). Format: [label=]url [wsurl]
+# Lines starting with '#' are comments. Availability of public gateways
+# changes often; this list was verified on 2026-08-21.
+publicnode=https://ethereum-rpc.publicnode.com wss://ethereum-rpc.publicnode.com
+drpc=https://eth.drpc.org
+flashbots=https://rpc.flashbots.net
+1rpc=https://1rpc.io/eth
+merkle=https://eth.merkle.io
+# llamarpc=https://eth.llamarpc.com     # was answering HTTP 521 on 2026-08-21
+# ankr=https://rpc.ankr.com/eth         # now requires an API key
