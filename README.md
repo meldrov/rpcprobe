@@ -1,5 +1,11 @@
 # rpcprobe
 
+[![ci](https://github.com/meldrov/rpcprobe/actions/workflows/ci.yml/badge.svg)](https://github.com/meldrov/rpcprobe/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/meldrov/rpcprobe?sort=semver)](https://github.com/meldrov/rpcprobe/releases)
+[![Go Reference](https://pkg.go.dev/badge/github.com/meldrov/rpcprobe.svg)](https://pkg.go.dev/github.com/meldrov/rpcprobe)
+[![Go Report Card](https://goreportcard.com/badge/github.com/meldrov/rpcprobe)](https://goreportcard.com/report/github.com/meldrov/rpcprobe)
+[![license](https://img.shields.io/github/license/meldrov/rpcprobe)](LICENSE)
+
 `dig`/`mtr` for EVM JSON-RPC providers. One command tells you, for a set of
 endpoints, who is lagging, who is serving a different chain history, who
 throttles you, and who does not support the methods your application needs.
@@ -42,6 +48,10 @@ git clone https://github.com/meldrov/rpcprobe
 cd rpcprobe
 make build          # -> bin/rpcprobe
 ```
+
+Prebuilt static binaries for Linux, macOS and Windows (amd64/arm64) are on
+the [Releases](https://github.com/meldrov/rpcprobe/releases) page, with a
+`checksums.txt` to verify downloads.
 
 Requires Go 1.26+. The only dependency outside the standard library is
 `github.com/coder/websocket` (for the subscription probe).
